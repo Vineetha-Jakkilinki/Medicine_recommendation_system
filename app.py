@@ -4,7 +4,6 @@ import numpy as np
 import pickle
 import ast
 import os
-import speech_recognition as sr
 from groq import Groq
 import smtplib
 from email.mime.text import MIMEText
@@ -618,9 +617,6 @@ div[data-testid="stMarkdownContainer"] p {
     font-size: 0.85rem;
 }
 /* GLOBAL TEXT FIX */
-p, span, div {
-    font-size: 1.15rem !important;
-}
 
 /* Streamlit markdown text */
 [data-testid="stMarkdownContainer"] p {
@@ -912,35 +908,6 @@ def page_symptom():
     )
     selected_from_dropdown = [symptom_map[r] for r in selected_readable]
     st.markdown('</div>', unsafe_allow_html=True)
-
-    # ── Method 2: Voice Input ───────────────────────────────────────────────
-    st.markdown('<div class="symptom-card"><div class="symptom-card-title">🎤 Method 2 — Voice Input</div>', unsafe_allow_html=True)
-    st.markdown("""
-    <div class="voice-area">
-        <div style="font-size:3rem;" class="pulse">🎙️</div>
-        <div style="color:#60a5fa;font-weight:600;margin-top:0.5rem;">Click the button below to record</div>
-        <div class="voice-area-text">Say something like: "I have fever, headache and joint pain"</div>
-    </div>
-    """, unsafe_allow_html=True)
-    
-    # 🎤 REAL VOICE INPUT BUTTON
-    if st.button("🎤 Record Voice"):
-        recognizer = sr.Recognizer()
-    try:
-        with sr.Microphone() as source:
-            st.info("🎙️ Listening... Speak now")
-            audio = recognizer.listen(source, timeout=5)
-
-            text = recognizer.recognize_google(audio)
-            st.success(f"You said: {text}")
-
-            voice_detected = extract_symptoms_from_text(text)
-
-            # store in session (important)
-            st.session_state.voice_symptoms = voice_detected
-
-    except Exception as e:
-        st.error(f"Error: {e}")
 
     voice_text = st.text_area(
         "Or type your symptoms in plain English:",
