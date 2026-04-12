@@ -543,7 +543,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
 }
 .stButton > button {
     background: linear-gradient(135deg, #1e6fff, #0050e6) !important;
-    color: white !important;
+    color: #ffffff !important;
     border: none !important;
     border-radius: 12px !important;
     font-family: 'Space Grotesk', sans-serif !important;
@@ -554,7 +554,11 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
     box-shadow: 0 4px 16px rgba(30, 111, 255, 0.35) !important;
     width: 100% !important;
 }
+.stButton > button span {
+    color: #ffffff !important;
+}
 .stButton > button:hover {
+    color: #00d4ff !important;
     transform: translateY(-2px) !important;
     box-shadow: 0 8px 24px rgba(30, 111, 255, 0.5) !important;
 }
