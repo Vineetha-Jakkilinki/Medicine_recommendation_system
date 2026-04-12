@@ -852,8 +852,8 @@ def page_home():
         </div>
         <div class="feature-card">
             <span class="feature-icon">🎤</span>
-            <div class="feature-title">Voice Input</div>
-            <div class="feature-desc">Describe your symptoms naturally using voice — the system detects and selects them automatically.</div>
+            <div class="feature-title">Text Input</div>
+            <div class="feature-desc">Describe your symptoms naturally using text — the system detects and selects them automatically.</div>
         </div>
         <div class="feature-card">
             <span class="feature-icon">💊</span>
