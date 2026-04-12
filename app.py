@@ -886,7 +886,7 @@ def page_symptom():
     <div class="symptom-header">
         <span class="section-tag">Step 1 of 2</span>
         <h2 class="section-title">Select Your Symptoms</h2>
-        <p style="color:#64748b;margin-top:0.5rem">Choose from the dropdown or use voice input below</p>
+        <p style="color:#64748b;margin-top:0.5rem">Choose from the dropdown or type input below</p>
     </div>
     """, unsafe_allow_html=True)
 
@@ -899,7 +899,7 @@ def page_symptom():
     symptom_map = {r: s for r, s in zip(readable_symptoms, symptom_list)}
 
     # ── Method 1: Dropdown ──────────────────────────────────────────────────
-    st.markdown('<div class="symptom-card"><div class="symptom-card-title">📋 Method 1 — Select from List</div>', unsafe_allow_html=True)
+    st.markdown('<div class="symptom-card"><div class="symptom-card-title"> Select from List</div>', unsafe_allow_html=True)
     selected_readable = st.multiselect(
         "Search and select symptoms:",
         options=readable_symptoms,
