@@ -81,7 +81,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
 .nav-btn {
     background: none;
     border: none;
-    color: #94a3b8;
+    color: #ffffff;
     font-family: 'Space Grotesk', sans-serif;
     font-size: 0.9rem;
     font-weight: 500;
@@ -92,8 +92,8 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
     text-decoration: none;
 }
 .nav-btn:hover, .nav-btn.active {
-    color: #fff;
-    background: rgba(30, 111, 255, 0.15);
+    color: #ffffff;
+    background: rgba(30, 111, 255, 0.25);
 }
 
 /* ── HERO SECTION ── */
