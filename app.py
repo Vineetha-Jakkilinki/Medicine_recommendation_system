@@ -787,8 +787,8 @@ def extract_symptoms_from_text(text):
 
 # ─── NAVBAR ─────────────────────────────────────────────────────────────────────
 def render_navbar():
-    pages = [("🏠 Home", "home"), ("🔍 Diagnosis", "symptom"),
-             ("ℹ️ About", "about"), ("👩‍💻 Developer", "developer"), ("📩 Contact", "contact")]
+    pages = [(" Home", "home"), (" Diagnosis", "symptom"),
+             (" About", "about"), (" Developer", "developer"), (" Contact", "contact")]
 
     cols = st.columns([3] + [1] * len(pages))
     with cols[0]:
