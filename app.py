@@ -641,6 +641,21 @@ label, .stLabel, [data-testid="stWidgetLabel"] {
 .stButton button {
     font-size: 1.05rem !important;
 }
+/* FORCE ALL STREAMLIT BUTTON TEXT TO WHITE */
+button, button * {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+/* Specifically target nav buttons */
+div[data-testid="stHorizontalBlock"] button {
+    color: #ffffff !important;
+}
+
+/* Fix hover also */
+button:hover, button:hover * {
+    color: #ffffff !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
