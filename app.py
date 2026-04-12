@@ -824,7 +824,7 @@ def page_home():
             st.session_state.page = "symptom"
             st.rerun()
     with col2:
-        if st.button("🎤 Voice Diagnosis", use_container_width=True):
+        if st.button("🎤 Input Diagnosis", use_container_width=True):
             st.session_state.page = "symptom"
             st.rerun()
     with col3:
