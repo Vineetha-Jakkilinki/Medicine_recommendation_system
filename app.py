@@ -518,7 +518,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
 }
 .stTextInput > div > div > input {
     background: #ffffff !important;
-    color: #000000 !important;   /* 👈 BLACK TEXT */
+    color: #ffffff !important;  
     border: 1px solid rgba(255,255,255,0.1) !important;
     border-radius: 12px !important;
     font-family: 'Space Grotesk', sans-serif !important;
@@ -527,7 +527,7 @@ html, body, [data-testid="stAppViewContainer"], [data-testid="stApp"] {
     background: rgba(255,255,255,0.04) !important;
     border: 1px solid rgba(255,255,255,0.1) !important;
     border-radius: 12px !important;
-    color: #000000 !important;   /* 👈 BLACK TEXT */
+    color: #ffffff  !important;   
     font-family: 'Space Grotesk', sans-serif !important;
 }
 .stTextInput > div > div > input {
