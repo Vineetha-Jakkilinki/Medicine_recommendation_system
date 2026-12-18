@@ -1316,7 +1316,7 @@ def page_contact():
                """, unsafe_allow_html=True)
 
              except Exception as e:
-               st.error("❌ Failed to send message. Please try again.")
+               st.error(f"Email Error: {type(e).__name__}: {e}")
 
         st.markdown('</div>', unsafe_allow_html=True)
 
