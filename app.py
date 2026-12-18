@@ -1250,7 +1250,7 @@ def page_developer():
 def send_email(name, user_email, subject, message):
 
     my_email = "vineethajakkilinki@gmail.com"
-    app_password = st.getenv("EMAIL_PASSWORD")  
+    app_password = st.secrets["EMAIL_PASSWORD"]  
 
     msg = MIMEMultipart()
     msg["From"] = my_email
