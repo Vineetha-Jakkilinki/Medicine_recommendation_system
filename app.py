@@ -1247,17 +1247,16 @@ def page_developer():
 # ═══════════════════════════════════════════════════════════════════════════════
 # PAGE 6 — CONTACT
 # ═══════════════════════════════════════════════════════════════════════════════
+
 def send_email(name, user_email, subject, message):
 
     my_email = "vineethajakkilinki@gmail.com"
-    app_password = st.secrets["EMAIL_PASSWORD"]  
+    app_password = st.secrets["EMAIL_PASSWORD"].replace(" ", "")
 
     msg = MIMEMultipart()
     msg["From"] = my_email
     msg["To"] = my_email
     msg["Subject"] = f"Contact Form: {subject}"
-
-    # so you can directly reply to user
     msg["Reply-To"] = user_email
 
     body = f"""
@@ -1272,11 +1271,10 @@ Message:
 
     msg.attach(MIMEText(body, "plain"))
 
-    server = smtplib.SMTP("smtp.gmail.com", 587)
-    server.starttls()
-    server.login(my_email, app_password)
-    server.send_message(msg)
-    server.quit()
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=20) as server:
+        server.login(my_email, app_password)
+        server.send_message(msg)
+
 def page_contact():
     st.markdown("""
     <div class="section-header">
